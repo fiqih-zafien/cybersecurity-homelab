@@ -1,0 +1,24 @@
+# Local environment and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Temporary files
+*.tmp
+*.swp
+*.log
+
+# Local reports may contain sensitive system details.
+# Review and sanitize before intentionally adding reports.
+reports/*
+!reports/.gitkeep
+
+# Never commit secrets or private keys
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+id_rsa
+id_ed25519
